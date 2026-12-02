@@ -155,6 +155,23 @@ Read context before editing: `prd.md` -> `design.md if present` -> `implement.md
 Code committed. Run `/trellis:finish-work`; if dirty, return to Phase 3.4 first.
 [/workflow-state:completed]
 
+[trellis-continuation]
+Resume only the active task bound in `## CURRENT TASK` from `get_context.py` (never infer or pick a task from `## ACTIVE TASKS`).
+If the active task pointer is missing, stale, conflicting, or unreadable, stop and report that state before doing any work.
+
+Route by `task.json.status` and existing task artifacts:
+- `status=planning`, no `prd.md` → **1.1** (`trellis-brainstorm`: write `prd.md`, stay in planning)
+- `status=planning`, `prd.md` only → classify lightweight vs complex (complex tasks also require `design.md` + `implement.md`) → **1.1** if incomplete
+- `status=planning`, required artifacts complete + `implement.jsonl` / `check.jsonl` empty or seed-only → **1.3** (curate worker context manifests)
+- `status=planning`, required artifacts + manifests complete (or inline mode) → **1.4** (ask user for review; run `task.py start` in the **main session only** after explicit confirmation — never delegate `task.py start` to a worker)
+- `status=in_progress`, implementation not started or incomplete → **2.1** (main session coordinates via `trellis channel spawn --agent implement` and integrates results)
+- `status=in_progress`, implementation done, not yet checked → **2.2** (main session coordinates via `trellis channel spawn --agent check` and reads raw events)
+- `status=in_progress`, check passed → **3.3** (spec update) → **3.4** (commit in main session) → `/trellis:finish-work`
+- `status=completed` → archive / `/trellis:finish-work` (if working tree is dirty, return to **3.4** first)
+
+Load detailed instructions for the chosen step via `python3 ./.trellis/scripts/get_context.py --mode phase --step <X.Y> --platform <platform>`.
+[/trellis-continuation]
+
 ---
 
 ## Rules
