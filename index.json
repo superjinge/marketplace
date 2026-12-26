@@ -50,6 +50,94 @@
       "tags": ["frontend", "performance", "web-vitals", "lighthouse", "optimization"]
     },
     {
+      "id": "code-review-expert",
+      "type": "skill",
+      "name": "Code Review Expert",
+      "description": "Dual-mode expert code review with 3-layer conditional reference loading (core checklists, stack custom packs, repo .trellis/spec) in interactive or headless Trellis check mode",
+      "path": "skills/code-review-expert",
+      "tags": ["code-review", "solid", "security", "concurrency", "dual-mode", "trellis", "quality"]
+    },
+    {
+      "id": "prototype",
+      "type": "skill",
+      "name": "Prototype",
+      "description": "Build throwaway logic or UI prototypes to validate state models and layouts with Trellis planning integration",
+      "path": "skills/prototype",
+      "tags": ["prototype", "design", "ui", "state-model", "planning"]
+    },
+    {
+      "id": "tdd-skill",
+      "type": "skill",
+      "name": "Test-Driven Development",
+      "description": "On-demand vertical TDD discipline for complex business rules, parsers, SDK contracts, and legacy characterization refactoring (Skill folder: skills/tdd; invoked as tdd, distinct from workflow id \"tdd\")",
+      "path": "skills/tdd",
+      "tags": ["tdd", "testing", "refactoring", "characterization", "quality"]
+    },
+    {
+      "id": "diagnosing-bugs",
+      "type": "skill",
+      "name": "Diagnosing Bugs",
+      "description": "Evidence-driven diagnosis loop for hard bugs and performance regressions using tight reproducible feedback loops",
+      "path": "skills/diagnosing-bugs",
+      "tags": ["debugging", "diagnosis", "performance", "root-cause"]
+    },
+    {
+      "id": "blast-radius",
+      "type": "skill",
+      "name": "Blast Radius",
+      "description": "Identify what a change could break beyond the diff and prove safety by running real code against key assumptions",
+      "path": "skills/blast-radius",
+      "tags": ["impact-analysis", "risk", "verification", "review"]
+    },
+    {
+      "id": "frontend-design",
+      "type": "skill",
+      "name": "Frontend Design",
+      "description": "Distinctive, intentional UI visual design paired with a 15-item pre-delivery interaction and accessibility baseline",
+      "path": "skills/frontend-design",
+      "tags": ["frontend", "design", "ui", "accessibility", "typography"]
+    },
+    {
+      "id": "create-verification-skill",
+      "type": "skill",
+      "name": "Create Verification Skill",
+      "description": "Generate a project-local verification skill that launches, drives, and captures evidence from your real app",
+      "path": "skills/create-verification-skill",
+      "tags": ["verification", "e2e", "testing", "automation"]
+    },
+    {
+      "id": "maintain-verification-skill",
+      "type": "skill",
+      "name": "Maintain Verification Skill",
+      "description": "Periodic audit loop that keeps a project-local verification skill and feature map aligned with source and live behavior",
+      "path": "skills/maintain-verification-skill",
+      "tags": ["verification", "e2e", "maintenance", "audit"]
+    },
+    {
+      "id": "codebase-design",
+      "type": "skill",
+      "name": "Codebase Design",
+      "description": "Shared vocabulary and principles for designing deep modules, clean seams, and AI-navigable module interfaces",
+      "path": "skills/codebase-design",
+      "tags": ["architecture", "deep-modules", "seams", "design"]
+    },
+    {
+      "id": "wayfinder",
+      "type": "skill",
+      "name": "Wayfinder",
+      "description": "Iterative fog-clearing navigation for Tier 3B foggy epics using map.md and a typed frontier queue before decomposition",
+      "path": "skills/wayfinder",
+      "tags": ["planning", "epics", "discovery", "architecture", "trellis"]
+    },
+    {
+      "id": "domain-modeling",
+      "type": "skill",
+      "name": "Domain Modeling",
+      "description": "Build and sharpen ubiquitous domain language in GLOSSARY.md and record high-bar architectural decisions in ADRs",
+      "path": "skills/domain-modeling",
+      "tags": ["ddd", "glossary", "adr", "domain-modeling", "architecture"]
+    },
+    {
       "id": "native",
       "type": "workflow",
       "name": "Native Trellis Workflow",

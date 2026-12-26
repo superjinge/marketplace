@@ -1,0 +1,7 @@
+interface:
+  display_name: "Code Review Expert"
+  short_description: "Dual-mode senior engineer code review (Interactive / Headless Trellis) with 3-layer conditional reference loading"
+  default_prompt: "Run a structured code review using 3-layer conditional reference loading (references/core/, references/custom/INDEX.md, and repo .trellis/spec/ or REVIEW.md) for SOLID violations, security/concurrency risks, stack-specific traps, and boundary bugs."
+
+# Agent-agnostic skill - works with any LLM provider.
+# No provider-specific configuration required.
